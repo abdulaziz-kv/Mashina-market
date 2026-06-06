@@ -1,1 +1,6 @@
-BOT_TOKEN = "8397354838:AAFt8u3l1gVjVdBVsiZA1A1Bj8jupA5L99M"
+from environs import Env
+
+env = Env()
+env.read_env()
+Token = env.str('BOT_TOKEN')
+DATABASE_URL = env.str('DATABASE_URL')
